@@ -4510,6 +4510,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Antwork](https://antwork.io?utm_source=awesome-remote-mcp-punkpeye&utm_medium=referral&utm_campaign=directories) `https://api.antwork.io/mcp`
   [![Antwork MCP connector](https://glama.ai/mcp/connectors/io.antwork/social/badges/score.svg)](https://glama.ai/mcp/connectors/io.antwork/social)
   🔐 - Draft, schedule and publish posts to Instagram, LinkedIn, X, Threads, Facebook, YouTube, TikTok and Pinterest.
+- [Blaze AI](https://www.blaze.ai/mcp) `https://dfy.blaze.ai/mcp`
+  [![Blaze AI MCP connector](https://glama.ai/mcp/connectors/ai.blaze.dfy/blaze/badges/score.svg)](https://glama.ai/mcp/connectors/ai.blaze.dfy/blaze)
+  🔐 - Small-business marketing: write, schedule and publish posts to 7 networks, make graphics and videos, see results.
 - [Breakreach](https://www.breakreach.com/agents) `https://api.breakreach.com/mcp`
   [![Breakreach MCP connector](https://glama.ai/mcp/connectors/com.breakreach/breakreach/badges/score.svg)](https://glama.ai/mcp/connectors/com.breakreach/breakreach)
   🔐 - Schedule and publish posts on 19 social networks, reply to comments and DMs, and read post analytics.
